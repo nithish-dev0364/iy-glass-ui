@@ -6,12 +6,7 @@
 do
     -- -----------------------------------------------------------------
     -- 0. SAFETY / GUARDS
-    -- -----------------------------------------------------------------
-    if not Holder or not ScaledHolder then
-        warn("[IY-Mod] Holder not found. Original UI may have failed.")
-        return
-    end
-
+    -- ---------------
     -- Stop original "minimize on mobile tap" behavior from fighting us.
     -- (We re-implement a cleaner version below.)
     pcall(function()
